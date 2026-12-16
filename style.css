@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.7;
+  color: #e2e8f0;
+  background: radial-gradient(circle at top center, #0f1e3a 0%, #060911 55%, #03050a 100%);
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Barre de navigation moderne en haut */
+header {
+  padding: 20px 16px 40px;
+  text-align: center;
+}
+
+nav {
+  max-width: 900px;
+  margin: 0 auto 36px;
+  background-color: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 50px;
+  padding: 10px 20px;
+  backdrop-filter: blur(8px);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav a {
+  display: inline-block;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 8px 16px;
+  border-radius: 30px;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+nav a:hover {
+  background-color: rgba(34, 197, 94, 0.18);
+  color: #4ade80;
+}
+
+/* Bloc profil */
+.profil {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.profil img {
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #22c55e;
+  box-shadow: 0 0 28px rgba(56, 189, 248, 0.4), 0 0 12px rgba(34, 197, 94, 0.4);
+  margin-bottom: 16px;
+}
+
+.profil h1 {
+  font-size: 2.1rem;
+  letter-spacing: 0.5px;
+  color: #f8fafc;
+  margin-bottom: 10px;
+}
+
+.profil p {
+  display: inline-block;
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.18), rgba(34, 197, 94, 0.18));
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+  padding: 6px 18px;
+  border-radius: 25px;
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+/* Contenu principal */
+main {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+section {
+  background-color: rgba(13, 20, 36, 0.92);
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid #1e3a5f;
+  border-left: 4px solid #22c55e;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+section:hover {
+  transform: translateY(-3px);
+  border-color: #38bdf8;
+  border-left-color: #4ade80;
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: #38bdf8;
+  margin-
